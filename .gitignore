@@ -1,0 +1,75 @@
+# ==========================================
+# LaTeX auxiliary files
+# ==========================================
+
+# Basic auxiliary files
+*.aux
+*.lof
+*.log
+*.lot
+*.out
+*.toc
+*.fls
+
+# DVI and XeTeX intermediate files
+*.dvi
+*.xdv
+*-converted-to.*
+
+# Bibliography files
+*.bbl
+*.bcf
+*.blg
+*-blx.aux
+*-blx.bib
+*.run.xml
+
+# latexmk files
+*.fdb_latexmk
+
+# SyncTeX files
+*.synctex
+*.synctex(busy)
+*.synctex.gz
+*.synctex.gz(busy)
+*.synctex.sum
+
+# Beamer files
+*.nav
+*.pre
+*.snm
+*.vrb
+
+# Hyperref files
+*.brf
+
+# Other LaTeX auxiliary files
+*.acn
+*.acr
+*.alg
+*.glg
+*.glo
+*.gls
+*.ist
+*.thm
+*.upa
+*.upb
+
+# ==========================================
+# Temporary and compressed files
+# ==========================================
+
+*.rar
+*.zip
+
+# ==========================================
+# Project directories
+# ==========================================
+
+word/
+docs/
+
+# ==========================================
+# VS Code
+# Uncomment the following line to ignore VS Code settings
+# .vscode/
